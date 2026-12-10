@@ -13,7 +13,7 @@ import { useEffect } from "react";
 import HomePage from "./HomePage";
 import "./global.css";
 
-const SOCIAL_IMAGE_ALT = "Iván Bozo Catalán — Ingeniero Civil en Computación, desarrollador de soluciones de software y fundador de Eunomi";
+const SOCIAL_IMAGE_ALT = "Iván Bozo Catalán — Software Engineer (Backend / Full Stack), Ingeniero Civil en Computación";
 
 type PageMetadataProps = { title: string; description: string; canonicalPath: string; noIndex?: boolean };
 
@@ -78,6 +78,7 @@ export default function App({ pathname, search }: { pathname?: string; search?: 
   else if (path === routes.pichilemu) pageContent = <><MetadataForRoute path={routes.pichilemu} /><PichilemuServicesPage /></>;
   else if (path === routes.eunomi || (legacyRoute && project === "school-transport")) pageContent = <><MetadataForRoute path={routes.eunomi} /><SchoolTransportCaseStudy /></>;
   else if (path === routes.gcms || (legacyRoute && project === "gcms")) pageContent = <><MetadataForRoute path={routes.gcms} /><GamingCenterCaseStudy /></>;
+  else if (path === routes.english) pageContent = <><MetadataForRoute path={routes.english} /><HomePage lang="en" /></>;
   else if (path === routes.home) pageContent = <><MetadataForRoute path={routes.home} /><HomePage /></>;
   else pageContent = <><PageMetadata title="Página no encontrada | Iván Bozo Catalán" description="La dirección solicitada no corresponde a una página disponible del portfolio." canonicalPath={path} noIndex /><NotFoundPage /></>;
 

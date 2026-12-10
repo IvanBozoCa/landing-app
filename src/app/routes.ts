@@ -1,5 +1,6 @@
 export const routes = {
   home: "/",
+  english: "/en",
   services: "/servicios",
   products: "/productos",
   contact: "/contacto",

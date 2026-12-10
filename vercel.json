@@ -63,6 +63,10 @@
       "destination": "/eunomi-escolar/privacidad/index.html"
     },
     {
+      "source": "/en",
+      "destination": "/en.html"
+    },
+    {
       "source": "/servicios",
       "destination": "/servicios.html"
     },

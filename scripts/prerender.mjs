@@ -36,8 +36,12 @@ function pageDocument(pathname, metadata, robots = metadata.noIndex ? "noindex, 
   html = replaceMeta(html, "name", "twitter:title", metadata.title);
   html = replaceMeta(html, "name", "twitter:description", metadata.description);
 
+  if (pathname === "/en") {
+    html = html.replace(/<html lang="[^"]*"/, '<html lang="en"').replace(/<meta property="og:locale" content="[^"]*"/, '<meta property="og:locale" content="en_US"');
+  }
+
   // Solo la portada describe a la persona (og:type=profile); el resto son páginas del sitio.
-  if (pathname !== "/") {
+  if (pathname !== "/" && pathname !== "/en") {
     html = replaceMeta(html, "property", "og:type", "website");
     html = html.replace(/\s*<meta property="profile:[^"]+" content="[^"]*" \/>/g, "");
   }

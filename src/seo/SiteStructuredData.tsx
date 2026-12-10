@@ -18,8 +18,8 @@ const person = {
   familyName: "Bozo Catalán",
   url: `${SITE_URL}/`,
   email: `mailto:${profileLinks.email}`,
-  jobTitle: ["Desarrollador full stack", "Ingeniero Civil en Computación", "Fundador de Eunomi"],
-  description: "Ingeniero Civil en Computación y desarrollador full stack. Construyó y opera Eunomi Escolar, plataforma de transporte escolar en producción.",
+  jobTitle: ["Software Engineer (Backend / Full Stack)", "Ingeniero Civil en Computación", "Fundador de Eunomi"],
+  description: "Ingeniero Civil en Computación y Software Engineer backend / full stack. Construyó y opera Eunomi Escolar, plataforma SaaS de transporte escolar en producción con 2 empresas cliente.",
   alumniOf: {
     "@type": "CollegeOrUniversity",
     name: "Universidad de O'Higgins",
@@ -89,7 +89,7 @@ const localService = {
 
 export default function SiteStructuredData({ path }: { path: string }) {
   const graph: object[] = [person, eunomi, website];
-  if (path === routes.home) graph.push(profilePage);
+  if (path === routes.home || path === routes.english) graph.push(profilePage);
   if (path === routes.pichilemu) graph.push(localService);
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@graph": graph }) }} />;
 }

@@ -10,7 +10,7 @@ export const profileLinks = {
   github: "https://github.com/IvanBozoCa",
   // Enlace ya utilizado en el JSON-LD original del sitio. Confirmar que sea el perfil público vigente.
   linkedin: "https://cl.linkedin.com/in/ivanbozocatalan",
-  // Versión web del CV 2026-10, sin número de teléfono.
+  // Versión web del CV Software Engineer 2026-12, sin número de teléfono (también /cv/ivan-bozo-catalan-en.pdf).
   cv: "/cv/ivan-bozo-catalan.pdf" as string | null,
   eunomi: EUNOMI_URL,
   eunomiEscolar: `${EUNOMI_URL}/escolar`,

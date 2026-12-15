@@ -3,6 +3,10 @@
   "trailingSlash": false,
   "rewrites": [
     {
+      "source": "/demo/carta",
+      "destination": "/demo/carta/index.html"
+    },
+    {
       "source": "/demo/escolar",
       "destination": "/demo/escolar/index.html"
     },

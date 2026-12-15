@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#077580">
+  <meta name="description" content="Prueba una carta en línea donde el cliente arma su pedido y lo envía al local por WhatsApp. Demo con un café ficticio.">
+  <title>Tu carta en el celular · Demo Eunomi</title>
+  <link rel="icon" href="/eunomi-escolar/logo-web.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Figtree:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/demo/restaurantes/club.css">
+  <link rel="stylesheet" href="/demo/carta/carta.css">
+</head>
+<body>
+<a class="skip" href="#experiencia">Saltar a la demo</a>
+<header class="top"><a class="brand" href="https://eunomi.cl/"><img src="/eunomi-escolar/logo-web.png" width="38" height="38" alt=""><span>Eunomi<small>CARTAS / DEMO</small></span></a><span class="demo-label"><i></i> Datos ficticios · Sin registro</span><button id="reset" class="quiet">Reiniciar demo</button></header>
+<main>
+  <section class="intro">
+    <div><p class="eyebrow">CARTA EN LÍNEA PARA RESTAURANTES Y CAFÉS</p><h1>Tu carta en el celular.<br><em>El pedido llega a tu WhatsApp.</em></h1></div>
+    <div class="intro-side">
+      <p>El cliente escanea el QR o abre tu enlace, arma su pedido y lo envía por WhatsApp ya ordenado: nombre, productos, entrega, pago y total. Tú no anotas nada a mano.</p>
+      <ul class="role-chips" aria-label="Cómo accede cada persona">
+        <li><strong>Cliente</strong><span>QR o enlace, sin app</span></li>
+        <li><strong>Local</strong><span>Recibe el pedido en WhatsApp</span></li>
+      </ul>
+    </div>
+  </section>
+  <div class="workspace">
+    <aside class="guide" aria-label="Qué probar">
+      <p class="eyebrow" id="progress"></p>
+      <h2>Prueba esto</h2>
+      <ol id="tasks" class="tasks carta-tasks"></ol>
+      <div class="adaptamos">
+        <strong>Qué adaptamos para tu local</strong>
+        <p>Tu marca y colores, tu carta con fotos y precios, horarios, retiro o despacho, tus datos de transferencia, tus redes, tu número de WhatsApp y el QR para las mesas.</p>
+      </div>
+      <p class="disclaimer">Simulación con un café ficticio. Las imágenes son referenciales. No se guardan datos ni se envían mensajes.</p>
+    </aside>
+    <section id="experiencia" class="experience" aria-label="Demo interactiva">
+      <div class="screen-shell"><div id="screen"></div></div>
+    </section>
+  </div>
+  <section class="closing"><div><p class="eyebrow">DE LA DEMO A TU LOCAL</p><h2>¿Te imaginas tu carta así?</h2><p>Conversemos sobre tu restaurante o café y cómo empezar.</p></div><a class="primary link-button" href="https://eunomi.cl/contacto?ref=demo-carta">Conversar sobre mi local <span aria-hidden="true">↗</span></a></section>
+</main>
+<footer>Eunomi · Demostración interactiva con datos ficticios · <a href="https://eunomi.cl/">Volver a eunomi.cl</a></footer>
+<noscript><p>Activa JavaScript para probar la demo.</p></noscript>
+<script type="module" src="/demo/carta/carta.js"></script>
+</body>
+</html>
